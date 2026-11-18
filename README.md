@@ -19,6 +19,10 @@ immune checkpoint therapy resistance." *Frontiers in Pharmacology* 2024; 14: 130
 [doi:10.3389/fphar.2023.1304996](https://doi.org/10.3389/fphar.2023.1304996) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC10792021).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Results section "Patient clinical information and metabolomics" says: "The study incorporated
@@ -208,7 +212,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) declare financial support was received for the research, authorship, and/or publication of this article. This study was generously funded by the National Natural Science Foundation of China under the grant numbers 81672857 and 82073346. Additional support was provided by the Chongqing Technological Innovation and Application Project with grant number cstc2018jscx-msybX0130."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
