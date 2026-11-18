@@ -43,6 +43,8 @@ The Sample_IDs carry patient numbers 1-10 and 12.
 ## Finding
 
 ```python
+import numpy as np
+
 np.random.seed(0)
 age   = np.random.randint(40, 75, 22)
 sex   = np.random.choice(["Male", "Female"], 22)
